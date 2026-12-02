@@ -20,6 +20,8 @@ MCP server for full Home Assistant control. AI agents (GitHub Copilot, Claude, e
   <img src="https://img.shields.io/badge/VS_Code_Insiders-Install_via_mcp.json-24bfa5?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install in VS Code Insiders">
 </a>
 
+[![Home Assistant MCP server](https://mcprush.com/badge/jarahkon-home-assistant-mcp/card.svg)](https://mcprush.com/to/jarahkon-home-assistant-mcp?ref=badge)
+
 ## Features
 
 - **Dashboard management** — Create, update, delete Lovelace dashboards and deploy full dashboard configs
